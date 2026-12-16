@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tekdt.xyz"><img src="https://img.shields.io/badge/Website-tekdt.xyz-0B7285?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://tekdt.org"><img src="https://img.shields.io/badge/Website-tekdt.org-0B7285?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://github.com/tekdt"><img src="https://img.shields.io/badge/GitHub-@tekdt-17202A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:dinhtrungtek@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-0B7285?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -41,7 +41,7 @@ I enjoy turning real-world technical challenges into practical and reliable solu
       <p>Turn an ordinary Windows PC into a network deployment station. SEZOY brings together Windows and Linux boot workflows, unattended deployment, driver handling, hardware diagnostics, and client management.</p>
       <p>
         <a href="https://github.com/tekdt/sezoybin"><img src="https://img.shields.io/badge/Releases%20%26%20Test%20Lab-Repository-087E8B?style=flat-square&logo=github" alt="SEZOY releases and test lab repository" /></a>
-        <a href="https://tekdt.xyz"><img src="https://img.shields.io/badge/Documentation-Visit%20Website-263746?style=flat-square&logo=readthedocs&logoColor=white" alt="SEZOY documentation" /></a>
+        <a href="https://tekdt.org"><img src="https://img.shields.io/badge/Documentation-Visit%20Website-263746?style=flat-square&logo=readthedocs&logoColor=white" alt="SEZOY documentation" /></a>
       </p>
       <sub>This repository hosts SEZOY installers and public test-lab resources. Product documentation is available on the website.</sub>
     </td>
